@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CIS 211 Internet & Web Technology</title>
+  <title>Journal | Aetherfield</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -12,6 +12,9 @@
     rel="stylesheet">
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Mono:wght@400&display=swap"
     rel="stylesheet">
   <link href="./css/styles.css" rel="stylesheet" />
 </head>
@@ -43,28 +46,124 @@
   </header>
 
   <main class="container">
-    <section class="hero">
-      
+    <!-- Journal Hero -->
+    <section class="journal-hero">
+      <h1 class="journal-hero-heading">
+        <svg class="journal-hero-stamp" viewBox="0 0 1240 460" role="img" aria-label="Aetherfield Journal">
+          <defs>
+            <!-- Light streaks that give the stamp its fabric texture -->
+            <pattern id="journal-hero-texture" width="48" height="48" patternUnits="userSpaceOnUse"
+              patternTransform="rotate(-24)">
+              <path d="M0 12 Q12 6 24 12 T48 12" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2" />
+              <path d="M0 36 Q12 30 24 36 T48 36" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
+            </pattern>
+            <!-- White circles that cut the perforated stamp edge -->
+            <pattern id="journal-hero-perf" width="20" height="20" patternUnits="userSpaceOnUse">
+              <circle cx="10" cy="10" r="7" fill="#ffffff" />
+            </pattern>
+          </defs>
 
+          <!-- Stamp body -->
+          <rect x="0" y="10" width="1240" height="440" fill="#7fb0f3" />
+          <rect x="0" y="10" width="1240" height="440" fill="url(#journal-hero-texture)" />
+
+          <!-- Perforated top and bottom edges -->
+          <rect x="0" y="0" width="1240" height="20" fill="url(#journal-hero-perf)" />
+          <rect x="0" y="440" width="1240" height="20" fill="url(#journal-hero-perf)" />
+
+          <!-- Inner frame -->
+          <rect x="16" y="30" width="1208" height="400" fill="none" stroke="#13213f" stroke-width="2" />
+
+          <!-- Diamond badge -->
+          <polygon points="157,230 560,64 680,64 1083,230 680,396 560,396" fill="none" stroke="#13213f"
+            stroke-width="3" />
+
+          <g fill="#13213f" text-anchor="middle">
+            <text x="620" y="112" font-family="Newsreader, Georgia, serif" font-size="32">earth</text>
+            <text x="258" y="240" font-family="Newsreader, Georgia, serif" font-size="32">tech</text>
+            <text x="982" y="240" font-family="Newsreader, Georgia, serif" font-size="32">data</text>
+            <text x="620" y="222" font-family="'Inter Tight', Inter, sans-serif" font-size="74" font-weight="500"
+              letter-spacing="-2">Aetherfield</text>
+            <text x="620" y="292" font-family="'Inter Tight', Inter, sans-serif" font-size="74" font-weight="500"
+              letter-spacing="-2">Journal</text>
+            <text x="620" y="372" font-family="'Inter Tight', Inter, sans-serif" font-size="40">&reg;</text>
+          </g>
+        </svg>
+      </h1>
     </section>
-    <section class="sustainability">
 
+    <!-- Latest Articles -->
+    <section class="latest-articles" aria-labelledby="latest-articles-heading">
+      <div class="latest-articles-inner">
+        <h2 id="latest-articles-heading" class="latest-articles-heading">Latest articles</h2>
+
+        <div class="latest-articles-grid">
+          <article class="latest-articles-card">
+            <img class="latest-articles-card-img" src="./images/article-climate-data-stack.png"
+              alt="White fabric floating against a pale blue sky">
+            <h3 class="latest-articles-card-title"><a href="./article.html">How to Build a Climate-Ready Data Stack</a></h3>
+            <p class="latest-articles-card-meta">Insights <span aria-hidden="true">·</span> 4 min</p>
+            <p class="latest-articles-card-excerpt">A practical guide for sustainability teams on integrating
+              emissions, waste, and energy data into modern workflows.</p>
+          </article>
+
+          <article class="latest-articles-card">
+            <img class="latest-articles-card-img" src="./images/article-impact-operational.png"
+              alt="Moss-covered rock face against a grey sky">
+            <h3 class="latest-articles-card-title"><a href="#">Sustainability Isn't a Side Project: Making Impact
+                Operational</a></h3>
+            <p class="latest-articles-card-meta">Strategy <span aria-hidden="true">·</span> 7 min</p>
+            <p class="latest-articles-card-excerpt">Why climate goals belong in your core roadmap—not just in the
+              annual ESG report.</p>
+          </article>
+
+          <article class="latest-articles-card">
+            <img class="latest-articles-card-img" src="./images/article-aetherfield-model.png"
+              alt="Silhouette of a person in front of wind turbines at sunset">
+            <h3 class="latest-articles-card-title"><a href="#">Inside the Aetherfield Model: How We Turn Data Into
+                Action</a></h3>
+            <p class="latest-articles-card-meta">Insights <span aria-hidden="true">·</span> 5 min</p>
+            <p class="latest-articles-card-excerpt">A behind-the-scenes look at our platform logic, system
+              architecture, and sustainability reasoning.</p>
+          </article>
+
+          <article class="latest-articles-card">
+            <img class="latest-articles-card-img" src="./images/article-spreadsheets-to-systems.png"
+              alt="Blue frost patterns on ice">
+            <h3 class="latest-articles-card-title"><a href="#">From Spreadsheets to Systems: The Evolution of Climate
+                Reporting</a></h3>
+            <p class="latest-articles-card-meta">Tooling <span aria-hidden="true">·</span> 6 min</p>
+            <p class="latest-articles-card-excerpt">Why legacy tools aren't enough—and what the next generation of
+              reporting looks like.</p>
+          </article>
+
+          <article class="latest-articles-card">
+            <img class="latest-articles-card-img" src="./images/article-carbon-accounting.png"
+              alt="Rocky mountain peak above a lake">
+            <h3 class="latest-articles-card-title"><a href="#">Carbon Accounting: Myths, Models, and Must-Haves</a>
+            </h3>
+            <p class="latest-articles-card-meta">Tooling <span aria-hidden="true">·</span> 6 min</p>
+            <p class="latest-articles-card-excerpt">Debunking common assumptions and offering a framework for getting
+              it right.</p>
+          </article>
+
+          <article class="latest-articles-card">
+            <img class="latest-articles-card-img" src="./images/article-feedback-loops.png"
+              alt="Hand holding a mirror that reflects the sky above a grass field">
+            <h3 class="latest-articles-card-title"><a href="#">Seeing Clearly: Designing Feedback Loops for
+                Sustainable Growth</a></h3>
+            <p class="latest-articles-card-meta">Strategy <span aria-hidden="true">·</span> 4 min</p>
+            <p class="latest-articles-card-excerpt">Building responsive systems that keep sustainability strategy
+              adaptive and actionable.</p>
+          </article>
+        </div>
+      </div>
     </section>
-    <section class="clarity">
 
-    </section>
-    <section class="acme">
-
-    </section>
-    <section class="journal">
-
-    </section>
-
-    <section class="testomonial">
-
-    </section>
-    <section class="request">
-
+    <!-- Subscribe -->
+    <section class="journal-subscribe" aria-labelledby="journal-subscribe-heading">
+      <h2 id="journal-subscribe-heading" class="journal-subscribe-heading">Subscribe to Aetherfield Journal</h2>
+      <a class="journal-subscribe-btn" href="#"><span aria-hidden="true">&bull;</span> Sign up to newsletter</a>
     </section>
   </main>
   <footer>
