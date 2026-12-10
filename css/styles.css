@@ -346,7 +346,19 @@ footer .footerLogo {
 /* about page hero*/
 .hero.about{
   display:flex;
+  background: #ccc;
   flex-direction: row;
+padding:0px;
+}
+.hero.about .aboutHeroText{
+  display:flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0rem 2.5rem;
+}
+.hero.about .aboutHeroText h1{
+  font-size:2.5rem;
+  text-align:left;
 }
 /*Sustainability*/
 .container .sustainability {
