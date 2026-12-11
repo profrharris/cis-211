@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CIS 211 Internet & Web Technology</title>
+  <title>Aetherfield | About</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -17,13 +17,17 @@
 </head>
 
 <body>
-  <header>
-    <nav>
-      <div class="logo">
-        <h3 class="textLogo"><a href="./index.html">Aetherfield</a> </h3>
-        <!-- <img src="./images/" alt="Logo" class="brandLogo"> -->
-      </div>
-      <ul>
+  <header class="site-header inner">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="./index.html">
+        <div class="logo">
+        </div>
+      </a>
+      <button type="button" class="nav-toggle" aria-controls="primary-menu" aria-expanded="false"
+        aria-label="Toggle navigation menu">
+        +
+      </button>
+      <ul id="primary-menu" class="nav-menu">
         <li><a href="./product.html">Product</a></li>
         <li><a href="./journal.html">Journal</a></li>
         <li><a href="./about.html">About</a></li>
@@ -43,8 +47,14 @@
   </header>
 
   <main class="container">
-    <section class="hero">
-
+    <section class="hero about">
+      <img src="./images/aboutHeroDesktop.png">
+      <div class="aboiutHeroText">
+        <p>Our Mission</p>
+        <h1>Climate action starts with better information. We help organizations turn complex data into measurable,
+          meaningful change.</h1>
+        <button class="btn">Meet the team</button>
+      </div>
 
     </section>
 
@@ -53,15 +63,20 @@
 
       <!--Michael's code ends here-->
     </section>
-    <section class="acme">
-
+    <section class="founder">
+      <!--Terrence's code goes here-->
+      <!--end of Terrence's code -->
     </section>
-    <section class="journal">
+    <section class="meetTeam">
+      <!--Corey's code gose here-->
 
+      <!--end of Corey's code-->
     </section>
 
-    <section class="testomonial">
+    <section class="request">
+      <!--Alison's code-->
 
+      <!--End of Alison's code-->
     </section>
 
   </main>
@@ -81,6 +96,9 @@
     </div>
     <div class="footerLogo"></div>
   </footer>
+  <script src="./js/nav.js">
+
+  </script>
 </body>
 
 </html>
