@@ -511,3 +511,126 @@ textarea {
     border-top: none;
   }
 }
+
+/* Terrence's Founder Story starts here */
+
+.founder-story {
+  grid-column: 1 / -1;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 60px 24px;
+}
+
+.founder-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.founder-image {
+  position: relative;
+  min-width: 0;
+}
+
+.founder-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.founder-sticker {
+  position: absolute;
+  top: -30px;
+  left: -24px;
+  width: 180px;
+  height: auto;
+  z-index: 1;
+}
+
+.founder-text {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.founder-label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.founder-text h2 {
+  font-size: 48px;
+  line-height: 1.1;
+  margin: 0 0 32px;
+}
+
+.founder-text p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .founder-story {
+    padding: 40px 24px;
+  }
+
+  .founder-content {
+    gap: 24px;
+  }
+
+  .founder-sticker {
+    width: 130px;
+    top: -20px;
+    left: -16px;
+  }
+
+  .founder-text h2 {
+    font-size: 36px;
+    margin-bottom: 24px;
+  }
+
+  .founder-text p {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .founder-story {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 32px 20px;
+  }
+
+  .founder-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .founder-sticker {
+    display: none;
+  }
+
+  .founder-text {
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .founder-text h2 {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+
+  .founder-text p {
+    font-size: 16px;
+  }
+}
+
+/* Terrence's Founder Story ends here */
