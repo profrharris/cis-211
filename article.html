@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CIS 211 Internet & Web Technology</title>
+  <title>Aetherfield | Article</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -14,15 +14,18 @@
     rel="stylesheet">
   <link href="./css/styles.css" rel="stylesheet" />
 </head>
-
 <body>
-  <header>
-    <nav>
-      <div class="logo">
-        <h3 class="textLogo"><a href="./index.html">Aetherfield</a> </h3>
-        <!-- <img src="./images/" alt="Logo" class="brandLogo"> -->
-      </div>
-      <ul>
+ <header class="site-header inner">
+    <nav class="navbar" aria-label="Primary navigation">
+     <a href="./index.html">
+        <div class="logo">
+        </div>
+      </a>
+      <button type="button" class="nav-toggle" aria-controls="primary-menu" aria-expanded="false"
+        aria-label="Toggle navigation menu">
+        +
+      </button>
+      <ul id="primary-menu" class="nav-menu">
         <li><a href="./product.html">Product</a></li>
         <li><a href="./journal.html">Journal</a></li>
         <li><a href="./about.html">About</a></li>
@@ -52,7 +55,7 @@
     </section>
     
   </main>
-  <footer>
+   <footer>
     <nav>
       <ul>
         <li><a href="./product.html">Product</a></li>
@@ -63,13 +66,14 @@
       </ul>
       <div class="copy">&copy; 2026. All rights reserved.</div>
     </nav>
-
-    
     <div class="footerImage">
 
     </div>
     <div class="footerLogo"></div>
   </footer>
+  <script src="./js/nav.js">
+    
+  </script>
 </body>
 
 </html>
