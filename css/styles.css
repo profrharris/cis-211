@@ -181,7 +181,6 @@ footer .footerLogo{
   align-items: center;
   justify-content: center;
 }
-
 .btn::before {
   content: "";
   display: inline-block;
@@ -202,17 +201,10 @@ footer .footerLogo{
   text-decoration: none;
   cursor: pointer;
 }
-
 .btn:hover {
   opacity: 0.9;
 }
 
-/* Card */
-.card {
-  padding: 1rem;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
 
 /* Hero */
 .hero {
@@ -264,4 +256,95 @@ textarea {
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+.clarity{
+  display:flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+/* Card */
+.clarity .card {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+/*Artcle hero - Kwasi*/
+
+
+/*End of article hero - Kwasi*/
+/* ==========================================================================
+   BREAKPOINT 1: Small Phones / Large Mobile (320px – 767px)
+   ========================================================================== */
+@media (min-width: 320px) and (max-width: 767px) {
+  .container {
+    max-width: 767px;
+    
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT 2: Tablet (768px – 1023px)
+   ========================================================================== */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .container {
+    max-width: 768px;
+    
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT 3: Laptop / Small Desktop (1024px – 1279px)
+   ========================================================================== */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .container {
+    max-width: 1024px;
+    
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT 4: Standard Desktop (1280px – 1535px)
+   ========================================================================== */
+@media (min-width: 1280px) and (max-width: 1535px) {
+  .container {
+    max-width: 1200px;
+    
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT 5: Large / Widescreen Desktop (1536px and up)
+   ========================================================================== */
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1360px;
+    
+  }
+}
+
+.article-intro {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px 0;
+}
+.article-details { 
+  width: 25%;
+}
+.article-summary { 
+  width: 75%;
+}
+.article-label {
+  font-size: 14px;
+  color: #666666;
+}
+.article-value {
+  font-size: 16px;
+  font-weight: 600;
+}
+.article-summary p {
+  font-size: 18px;
+  line-height: 1.6;
 }
