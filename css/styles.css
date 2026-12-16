@@ -511,4 +511,29 @@ textarea {
     padding: 0;
     border-top: none;
   }
+}/* Jaylen's Meet the Team Css */
+.meetTeam {
+  grid-column: 1 / -1;
+  padding: 60px 32px;
+}
+.meetTeam-heading {
+  font-size: 32px;
+  margin-bottom: 32px;
+}
+.meetTeam-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.meetTeam-table th,
+.meetTeam-table td {
+  text-align: left;
+  padding: 16px 0;
+  border-bottom: 1px solid #ddd;
+}
+.meetTeam-table th{
+  font-weight: 600;
+}
+.meetTeam-table td a {
+  color: inherit;
+  text-decoration: underline;
 }
