@@ -359,6 +359,7 @@ footer .footerLogo {
 }
 /*Sustainability*/
 .container .sustainability {
+  grid-column: 1 / 13;
   grid-row: 2;
 }
 
