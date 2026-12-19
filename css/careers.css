@@ -1,0 +1,149 @@
+/* Careers Page */
+/* Mobile first: 335px content width with 20px side padding by default */
+
+/* Page background: the shared blue-to-cream gradient stretches over the whole page so it reaches the footer */
+main.careersContainer {
+  background-size: 100% 100%;
+  padding-top: 48px; /* Less space under the header on phones */
+}
+
+/* Fonts (only used inside the careers section) */
+.careers {
+  --careers-sans: 'Inter Tight', var(--font-sans);
+  --careers-serif: 'Newsreader', var(--font-serif);
+  --careers-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  grid-column: 1 / -1; /* Spans all 12 columns of the careers grid */
+  padding: 0 20px 120px; /* 120px of gradient below the last card */
+}
+
+.careers-inner {
+  max-width: 820px; /* Card column never grows past 820px, centered */
+  margin: 0 auto;
+}
+
+/* Title */
+.careers-title {
+  font-family: var(--careers-serif);
+  font-size: 2.25rem; /* 36px title */
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #111111;
+  margin: 0 0 32px;
+}
+
+.careers-title span {
+  display: block; /* "Aetherfield" sits on its own line */
+  font-family: var(--careers-sans);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+/* Job cards (button sits under the text on mobile) */
+.careers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* 16px between cards */
+}
+
+.careers-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 24px;
+  text-align: left;
+}
+
+.careers-card-open {
+  background-color: transparent;
+  border: 1px dashed #8a8f98; /* Dashed outline for the open application */
+}
+
+.careers-card-title {
+  font-family: var(--careers-sans);
+  font-size: 1rem; /* 16px job title */
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: #111111;
+  margin: 0 0 2px;
+}
+
+.careers-card-meta {
+  font-family: var(--careers-mono);
+  font-size: 0.75rem; /* 12px job type and location */
+  color: #8a8f98;
+  margin: 0 0 16px;
+}
+
+.careers-card-text {
+  font-family: var(--careers-serif);
+  font-size: 1rem; /* 16px description */
+  line-height: 1.45;
+  color: #222222;
+  margin: 0;
+}
+
+.careers-card-btn {
+  flex-shrink: 0;
+  font-family: var(--careers-mono);
+  font-size: 0.75rem; /* 12px button label */
+  line-height: 16px;
+  color: #ffffff;
+  background-color: #111111;
+  padding: 10px 16px; /* 96 x 36px button */
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.careers-card-btn:hover {
+  opacity: 0.85;
+}
+
+/* Large phones (640px and up): slightly larger title */
+@media (min-width: 640px) {
+  .careers-title {
+    font-size: 3rem; /* 48px title */
+  }
+}
+
+/* Tablet (768px to 1279px): 760px cards at 800px wide, button moves to the top right of each card */
+@media (min-width: 768px) {
+  main.careersContainer {
+    padding-top: 80px; /* Back to the shared 5rem space under the header */
+  }
+
+  .careers-title {
+    font-size: 3.75rem; /* 60px title */
+    margin-bottom: 40px;
+  }
+
+  .careers-card {
+    flex-direction: row; /* Text on the left, button on the right */
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px;
+  }
+
+  .careers-card-info {
+    flex: 1;
+    max-width: 600px; /* Keeps the description at a readable line length */
+  }
+}
+
+/* Laptop (1024px and up): title steps up toward the desktop size */
+@media (min-width: 1024px) {
+  .careers-title {
+    font-size: 4rem; /* 64px title */
+  }
+}
+
+/* Desktop (1280px and up): 820px card column centered in the page, 72px title */
+@media (min-width: 1280px) {
+  .careers-title {
+    font-size: 4.5rem; /* 72px title */
+  }
+}

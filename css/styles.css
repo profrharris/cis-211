@@ -512,3 +512,352 @@ textarea {
     border-top: none;
   }
 }
+
+/* Journal + Article pages: layout inside the shared grid */
+/* Only applies to pages with body class "journal-page". Each section spans all 12 columns,
+   and the row gap is removed so the empty grid rows don't add white space above the footer */
+.journal-page main.container {
+  row-gap: 0;
+}
+
+.journal-page main.container > section {
+  grid-column: 1 / -1;
+}
+
+/* Journal, Article + Careers pages: footer fit on phones and tablets */
+/* Only applies to pages with body class "journal-page" or "careers-page"; the shared footer is unchanged elsewhere.
+   Mobile (default): links wrap and center above the copyright, image and logo shrink to the screen width */
+.journal-page footer,
+.careers-page footer {
+  height: auto; /* Grows with its content instead of the fixed 588px */
+  gap: 24px;
+  padding-bottom: 24px;
+}
+
+.journal-page footer nav,
+.careers-page footer nav {
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.journal-page footer nav ul,
+.careers-page footer nav ul {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 16px; /* 4px between rows, 16px between links */
+}
+
+.journal-page footer .footerImage,
+.careers-page footer .footerImage {
+  height: 120px; /* Shorter image strip on phones */
+}
+
+.journal-page footer .footerLogo,
+.careers-page footer .footerLogo {
+  height: auto;
+  aspect-ratio: 1240 / 204; /* Keeps the whole logo visible at any width */
+  background-size: contain;
+}
+
+/* Tablet (768px and up): links on the left, copyright on the right, full 280px image */
+@media (min-width: 768px) {
+  .journal-page footer nav,
+  .careers-page footer nav {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .journal-page footer .footerImage,
+  .careers-page footer .footerImage {
+    height: 280px;
+  }
+}
+
+/* Desktop (1280px and up): back to the shared 588px footer */
+@media (min-width: 1280px) {
+  .journal-page footer,
+  .careers-page footer {
+    height: 588px;
+    gap: 0;
+    padding-bottom: 1.25rem;
+  }
+}
+
+
+/* Journal: Fonts (Figma fonts, only used inside the journal sections) */
+.journal-hero,
+.latest-articles,
+.journal-subscribe {
+  --journal-sans: 'Inter Tight', var(--font-sans);
+  --journal-serif: 'Newsreader', var(--font-serif);
+  --journal-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Journal: Hero */
+/* Mobile (default): stamp banner fills the 335px content width, 20px side padding */
+.journal-hero {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 16px 20px 0;
+}
+
+.journal-hero-heading {
+  max-width: 1240px; /* Banner never grows past 1240px, centered */
+  margin: 0 auto;
+}
+
+.journal-hero-stamp {
+  display: block;
+  width: 100%;
+  height: auto; /* Keeps the 1240 x 460 shape at every width */
+}
+
+/* Large phones (640px and up): banner follows the wider screen, a little more space above */
+@media (min-width: 640px) {
+  .journal-hero {
+    padding-top: 20px;
+  }
+}
+
+/* Tablet (768px to 1279px): banner sits in the Figma 760px tablet column */
+@media (min-width: 768px) {
+  .journal-hero-heading {
+    max-width: 760px;
+  }
+}
+
+/* Laptop (1024px and up): same 760px tablet column, more space above */
+@media (min-width: 1024px) {
+  .journal-hero {
+    padding-top: 24px;
+  }
+}
+
+/* Desktop (1280px and up): banner opens up to the full 1240px width */
+@media (min-width: 1280px) {
+  .journal-hero-heading {
+    max-width: 1240px;
+  }
+}
+
+
+/* Journal: Latest Articles */
+/* Mobile (default): 335px content width, 20px side padding, cards stacked in one column */
+.latest-articles {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 28px 20px 40px;
+}
+
+.latest-articles-inner {
+  max-width: 1240px; /* Content never grows past 1240px, centered */
+  margin: 0 auto;
+}
+
+.latest-articles-heading {
+  font-family: var(--journal-sans);
+  font-size: 1.375rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #111111;
+  margin: 0 0 24px;
+}
+
+.latest-articles-grid {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 56px; /* 56px space between stacked cards */
+}
+
+.latest-articles-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.latest-articles-card-img {
+  width: 100%;
+  aspect-ratio: 12 / 7; /* Same image ratio as the Figma at every size (335 x ~195px on mobile) */
+  object-fit: cover;
+  background-color: #e9edf2; /* Placeholder color until images load */
+  margin-bottom: 12px;
+}
+
+.latest-articles-card-title {
+  font-family: var(--journal-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin: 0 0 4px;
+}
+
+.latest-articles-card-title a {
+  color: #111111;
+  text-decoration: none;
+}
+
+.latest-articles-card-title a:hover {
+  text-decoration: underline;
+}
+
+.latest-articles-card-meta {
+  font-family: var(--journal-mono);
+  font-size: 0.75rem;
+  color: #8a8f98;
+  margin: 0 0 12px;
+}
+
+.latest-articles-card-excerpt {
+  font-family: var(--journal-serif);
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #333333;
+  margin: 0;
+}
+
+/* Large phones (640px and up): still one column, slightly larger heading */
+@media (min-width: 640px) {
+  .latest-articles-heading {
+    font-size: 1.5rem; /* 24px heading */
+  }
+}
+
+/* Tablet (768px to 1279px): one column of cards in the Figma 760px tablet column */
+@media (min-width: 768px) {
+  .latest-articles {
+    padding: 40px 20px 48px; /* More top/bottom breathing room */
+  }
+
+  .latest-articles-inner {
+    max-width: 760px; /* Keeps cards at the 760px tablet width instead of stretching */
+  }
+
+  .latest-articles-heading {
+    font-size: 1.75rem; /* 28px heading */
+  }
+
+  .latest-articles-grid {
+    gap: 80px; /* 80px between cards */
+  }
+
+  .latest-articles-card-title {
+    font-size: 1.125rem; /* 18px card titles */
+  }
+}
+
+/* Laptop (1024px and up): same 760px column, larger heading and more space above */
+@media (min-width: 1024px) {
+  .latest-articles {
+    padding-top: 56px;
+  }
+
+  .latest-articles-heading {
+    font-size: 2rem; /* 32px heading */
+  }
+}
+
+/* Desktop (1280px and up): 1240px max content width, two-column card grid */
+@media (min-width: 1280px) {
+  .latest-articles {
+    padding: 72px 20px 48px;
+  }
+
+  .latest-articles-inner {
+    max-width: 1240px; /* Opens up to the full desktop width */
+  }
+
+  .latest-articles-heading {
+    font-size: 2.25rem; /* 36px heading */
+    margin-bottom: 32px;
+  }
+
+  .latest-articles-grid {
+    flex-direction: row; /* Cards switch from stacked to side by side */
+    flex-wrap: wrap; /* Wraps into rows of two */
+    justify-content: space-between;
+    column-gap: 16px; /* 16px between the two columns */
+    row-gap: 80px; /* 80px between rows */
+  }
+
+  .latest-articles-card {
+    flex: 0 1 calc(50% - 8px); /* Each card is half the width minus half the 16px gap */
+  }
+}
+
+
+/* Journal: Subscribe */
+/* Mobile (default): heading and button centered in a light grey band */
+.journal-subscribe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  background-color: #f7f8fa;
+  padding: 40px 20px 48px;
+  text-align: center;
+}
+
+.journal-subscribe-heading {
+  font-family: var(--journal-sans);
+  font-size: 1.125rem; /* 18px heading */
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: #111111;
+  margin: 0;
+}
+
+.journal-subscribe-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--journal-mono);
+  font-size: 0.6875rem; /* 11px button label */
+  color: #ffffff;
+  background-color: #111111;
+  padding: 6px 12px;
+  text-decoration: none;
+}
+
+.journal-subscribe-btn:hover {
+  opacity: 0.85;
+}
+
+/* Large phones (640px and up): slightly larger heading */
+@media (min-width: 640px) {
+  .journal-subscribe-heading {
+    font-size: 1.1875rem; /* 19px heading */
+  }
+}
+
+/* Tablet (768px and up): more vertical space around the band */
+@media (min-width: 768px) {
+  .journal-subscribe {
+    padding: 48px 20px 56px;
+  }
+
+  .journal-subscribe-heading {
+    font-size: 1.25rem; /* 20px heading */
+  }
+}
+
+/* Laptop (1024px and up): heading steps up toward the desktop size */
+@media (min-width: 1024px) {
+  .journal-subscribe-heading {
+    font-size: 1.375rem; /* 22px heading */
+  }
+}
+
+/* Desktop (1280px and up): widest spacing, 24px heading */
+@media (min-width: 1280px) {
+  .journal-subscribe {
+    padding: 56px 20px 64px;
+  }
+
+  .journal-subscribe-heading {
+    font-size: 1.5rem; /* 24px heading */
+  }
+}
