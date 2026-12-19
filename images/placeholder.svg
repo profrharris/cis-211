@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
-  <!-- Image placeholder: swap the img src for the real photo when it's ready -->
-  <rect width="1200" height="700" fill="#e9edf2" />
-  <g fill="none" stroke="#b4bfcc" stroke-width="6" stroke-linejoin="round">
-    <rect x="530" y="290" width="140" height="120" rx="8" />
-    <polyline points="530,390 580,340 615,375 635,355 670,390" />
-  </g>
-  <circle cx="640" cy="318" r="10" fill="#b4bfcc" />
-</svg>
