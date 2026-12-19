@@ -42,7 +42,7 @@
 
 .article-hero-img {
   width: 100%;
-  aspect-ratio: 3 / 2; /* Mobile hero image ratio */
+  aspect-ratio: 5 / 2; /* Figma uses the same wide 5:2 hero at every size */
   object-fit: cover;
   background-color: #dfe6f3;
 }
@@ -162,6 +162,7 @@
 }
 
 .article-card-title {
+  color: #111111; /* Titles without their own article page are plain text */
   font-family: var(--article-sans);
   font-size: 1rem;
   font-weight: 500;
@@ -194,12 +195,8 @@
   margin: 0;
 }
 
-/* Large phones (640px and up): wider hero image and slightly larger section heading */
+/* Large phones (640px and up): slightly larger section heading */
 @media (min-width: 640px) {
-  .article-hero-img {
-    aspect-ratio: 2 / 1; /* Between the mobile 3:2 and tablet 5:2 shapes */
-  }
-
   .article-recent-heading {
     font-size: 1.75rem; /* 28px heading */
   }
@@ -210,10 +207,6 @@
   .article-header {
     max-width: 800px; /* 760px content + 20px padding on each side */
     padding-top: 48px;
-  }
-
-  .article-hero-img {
-    aspect-ratio: 5 / 2; /* Wider, shorter hero image */
   }
 
   .article-body p {

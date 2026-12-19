@@ -686,6 +686,7 @@ textarea {
 }
 
 .latest-articles-card-title {
+  color: #111111; /* Titles without their own article page are plain text */
   font-family: var(--journal-sans);
   font-size: 1rem;
   font-weight: 500;
